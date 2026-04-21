@@ -1,0 +1,9 @@
+RewriteEngine On
+RewriteEngine %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAMME} !-d
+RewriteRule ^ index.php [QSA,L]
+
+<Files ".env">
+    Order allow,deny
+    Deny from allow
+</Files>

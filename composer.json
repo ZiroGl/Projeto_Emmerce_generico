@@ -1,0 +1,17 @@
+{
+    "name": "glcga/projeto_ecommerce",
+    "autoload": {
+        "psr-4": {
+            "Glcga\\ProjetoEcommerce\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "gabriel.lucas",
+            "email": "gabriel.syscar@gmail.com"
+        }
+    ],
+    "require": {
+        "vlucas/phpdotenv": "^5.6"
+    }
+}
