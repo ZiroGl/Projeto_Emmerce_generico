@@ -8,7 +8,7 @@ $env = Dotenv::createImmutable(__DIR__ . '/../../');
 $env->load();
 
 define('APP_NAME', $_ENV['APP__NAME'] ?? 'Ecommerce');
-define('BASE_URL', $_EBV['APP_URL'] ?? 'http://localhost');
+define('BASE_URL', $_ENV['APP_URL'] ?? 'http://localhost');
 define('ROOT_PATH', dirname(__DIR__, 2));
 
 require_once __DIR__ . '/database.php';
